@@ -1,0 +1,95 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Tyler Singer-Clark": {
+      "orcid": "0000-0001-8636-5075"
+    },
+    "Xianda Hou": {
+      "orcid": "0009-0002-2066-8561"
+    },
+    "Nicholas Card": {},
+    "Maitreyee Wairagkar": {
+      "orcid": "0000-0002-9546-2843"
+    },
+    "Carrina Iacobacci": {
+      "orcid": "0000-0003-1690-6272"
+    },
+    "Hamza Peracha": {
+      "orcid": "0009-0009-9686-2396"
+    },
+    "Leigh Hochberg": {},
+    "Sergey Stavisky": {},
+    "David Brandman": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.prr4xgxzq",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1088/1741-2552/add0e5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001421",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001421",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: Speech motor cortex enables BCI cursor control and click",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "913 MB (105 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Intracortical recordings from a participant in the BrainGate2 clinical trial, who controlled a brain-computer interface cursor and click using speech motor cortex. The data are 10 ms binned spike-band power from 256 channels of four Utah microelectrode arrays in ventral precentral gyrus. They cover 52 task blocks across three post-implant sessions and are packaged in BIDS-iEEG BrainVision format.",
+  "methods_description": "Four 64-channel Utah microelectrode arrays (256 channels) were implanted in ventral precentral gyrus. Upstream preprocessing applied 250 Hz high-pass filtering and extracted 10 ms binned spike-band power and threshold crossings. Tasks were radial-8 cursor calibration, simultaneous speech and cursor control, dense grid cursor and click evaluation, and a words cursor/click block. The 52 blocks were converted to BrainVision BIDS-iEEG at 100 Hz.",
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "speech motor cortex"
+    },
+    {
+      "term": "Utah array"
+    },
+    {
+      "term": "spike-band power"
+    },
+    {
+      "term": "cursor control"
+    },
+    {
+      "term": "BrainGate2"
+    }
+  ],
+  "source_hash": "01e69df9e6126c469887bbb1be058ac8bfa97e6e17530d3962f534d9b14ce506"
+}
