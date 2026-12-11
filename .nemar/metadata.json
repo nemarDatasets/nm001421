@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data from: Speech motor cortex enables BCI cursor control and click",
-  "description": "Processed intracortical electrophysiology dataset from a participant in the BrainGate2 clinical trial, with four 64-channel Utah microelectrode arrays (256 channels) in ventral precentral gyrus (speech motor cortex). It contains 10 ms binned spike-band power from 52 task blocks across three post-implant sessions, covering radial-8 calibration, simultaneous speech and cursor control, grid evaluation, and word-based cursor/click tasks. The data support research on brain-computer interface cursor control and click using speech motor cortex, and are converted to BIDS-iEEG BrainVision format from a Dryad release.",
-  "methods_description": "Utah microelectrode array recordings from a BrainGate2 trial participant were high-pass filtered at 250 Hz and binned at 10 ms to give spike-band power at 100 Hz. Upstream preprocessing was done by the Dryad data providers. The 52 block-wise .mat files were then converted to BrainVision BIDS-iEEG with electrode group labels and trial event timing.",
+  "description": "Processed intracortical electrophysiology recordings from a BrainGate2 clinical trial participant (T15) with four 64-channel Utah microelectrode arrays in ventral precentral gyrus (speech motor cortex). The dataset contains 10 ms binned spike-band power from 52 task blocks across three post-implant sessions, covering radial-8 calibration, simultaneous speech and cursor control, and grid cursor/click evaluation. It supports research on brain-computer interface cursor control and click decoding from speech motor cortex.",
+  "methods_description": "Recordings came from 4 x 64-channel Utah arrays (256 channels) in ventral precentral gyrus during cursor control tasks across three post-implant days. Upstream preprocessing applied 250 Hz high-pass filtering and extracted 10 ms binned spike-band power and threshold crossings. The 52 blocks were then converted to BrainVision BIDS-iEEG format at 100 Hz.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -50,7 +50,7 @@
       "term": "cursor control"
     },
     {
-      "term": "iEEG"
+      "term": "BrainGate2"
     }
   ],
   "related_identifiers": [
@@ -92,5 +92,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "01e69df9e6126c469887bbb1be058ac8bfa97e6e17530d3962f534d9b14ce506"
+  "source_hash": "666765e8e5c92752cb23a39d7de107b4f913002c261a15a3d5edd53d4e10aab4"
 }
