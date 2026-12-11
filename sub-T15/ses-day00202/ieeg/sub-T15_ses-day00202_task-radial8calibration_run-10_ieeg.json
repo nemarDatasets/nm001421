@@ -1,0 +1,19 @@
+{
+  "TaskName": "radial8calibration",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "SpikeBandPower": {
+      "BinSizeMs": 10,
+      "Note": "10 ms binned spike-band power from 256 Utah-array electrodes (4x64 arrays in vPCG) as released on Dryad"
+    }
+  },
+  "iEEGReference": "n/a",
+  "RecordingDuration": 180.43,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 256,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}
