@@ -1,0 +1,34 @@
+{
+  "onset": {
+    "Description": "Trial start onset relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Trial duration from trial_start_bin to trial_end_bin (or next trial start)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Task condition for the block",
+    "Levels": {
+      "radial8calibration": "Radial-8 center-out BCI cursor calibration task",
+      "speechcursor": "Simultaneous speech and 2D cursor control task (acq-verbal with spoken prompts; acq-control without speaking)",
+      "gridevaluation": "Dense grid target cursor evaluation and click task",
+      "words": "Words task block on day00202 with cursor and click control"
+    }
+  },
+  "speech_prompt": {
+    "Description": "Prompted word shown above target in simultaneous speech-and-cursor trials (n/a otherwise)"
+  },
+  "target_presentation_sec": {
+    "Description": "Time (s from recording start) when target and prompt appeared",
+    "Units": "s"
+  },
+  "cursor_go_cue_sec": {
+    "Description": "Time (s from recording start) when target turned green for cursor movement",
+    "Units": "s"
+  },
+  "speech_go_cue_sec": {
+    "Description": "Time (s from recording start) when speech go beep played (n/a when absent)",
+    "Units": "s"
+  }
+}
