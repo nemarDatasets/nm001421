@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: Speech motor cortex enables BCI cursor control and click",
+  "description": "Processed intracortical electrophysiology dataset from a participant in the BrainGate2 clinical trial, with four 64-channel Utah microelectrode arrays (256 channels) in ventral precentral gyrus (speech motor cortex). It contains 10 ms binned spike-band power from 52 task blocks across three post-implant sessions, covering radial-8 calibration, simultaneous speech and cursor control, grid evaluation, and word-based cursor/click tasks. The data support research on brain-computer interface cursor control and click using speech motor cortex, and are converted to BIDS-iEEG BrainVision format from a Dryad release.",
+  "methods_description": "Utah microelectrode array recordings from a BrainGate2 trial participant were high-pass filtered at 250 Hz and binned at 10 ms to give spike-band power at 100 Hz. Upstream preprocessing was done by the Dryad data providers. The 52 block-wise .mat files were then converted to BrainVision BIDS-iEEG with electrode group labels and trial event timing.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Tyler Singer-Clark": {
       "orcid": "0000-0001-8636-5075"
@@ -22,49 +27,6 @@
     "Sergey Stavisky": {},
     "David Brandman": {}
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5061/dryad.prr4xgxzq",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1088/1741-2552/add0e5",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001421",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001421",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Data from: Speech motor cortex enables BCI cursor control and click",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "ieeg"
-  ],
-  "resource_type_specific": "iEEG Dataset",
-  "sizes": [
-    "913 MB (105 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk"
-  ],
-  "description": "Intracortical recordings from a participant in the BrainGate2 clinical trial, who controlled a brain-computer interface cursor and click using speech motor cortex. The data are 10 ms binned spike-band power from 256 channels of four Utah microelectrode arrays in ventral precentral gyrus. They cover 52 task blocks across three post-implant sessions and are packaged in BIDS-iEEG BrainVision format.",
-  "methods_description": "Four 64-channel Utah microelectrode arrays (256 channels) were implanted in ventral precentral gyrus. Upstream preprocessing applied 250 Hz high-pass filtering and extracted 10 ms binned spike-band power and threshold crossings. Tasks were radial-8 cursor calibration, simultaneous speech and cursor control, dense grid cursor and click evaluation, and a words cursor/click block. The 52 blocks were converted to BrainVision BIDS-iEEG at 100 Hz.",
   "keywords": [
     {
       "term": "intracortical recording"
@@ -88,8 +50,47 @@
       "term": "cursor control"
     },
     {
-      "term": "BrainGate2"
+      "term": "iEEG"
     }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.prr4xgxzq",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1088/1741-2552/add0e5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001421",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001421",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "sizes": [
+    "913 MB (105 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
   ],
   "source_hash": "01e69df9e6126c469887bbb1be058ac8bfa97e6e17530d3962f534d9b14ce506"
 }
