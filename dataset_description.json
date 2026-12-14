@@ -39,5 +39,6 @@
   "HowToAcknowledge": "Please cite the original Dryad data release in SourceDatasets and the primary publication in ReferencesAndLinks.",
   "EthicsApprovals": [
     "This research was conducted as part of the BrainGate2 clinical trial (NCT00912041). Permission for the trial was granted by the U.S. Food and Drug Administration under an Investigational Device Exemption (Caution: Investigational device. Limited by federal law to investigational use). This study was approved by the Institutional Review Board at Mass General Brigham (#2009P000505) and at the University of California, Davis (protocol #1843264)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001421"
 }
