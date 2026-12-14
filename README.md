@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001421-blue)](https://doi.org/10.82901/nemar.nm001421)
+
 # Data from: Speech motor cortex enables BCI cursor control and click
 
 ## Overview
